@@ -1,0 +1,9 @@
+[package]
+name = "dionisio-rose"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+dionisio-core = { path = "../dionisio-core" }
+serde.workspace = true

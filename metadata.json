@@ -1,0 +1,6 @@
+{
+  "name": "Kerno — Navegador y Motor de Renderizado en Rust",
+  "description": "Un navegador web en Rust con su propio motor de renderizado HTML/CSS, inspector interactivo en tiempo real y proyecto Cargo completo listo para compilar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

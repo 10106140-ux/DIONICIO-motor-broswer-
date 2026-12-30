@@ -1,0 +1,19 @@
+[package]
+name = "dionisio-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+dionisio-core = { path = "../dionisio-core" }
+dionisio-memory = { path = "../dionisio-memory" }
+dionisio-net = { path = "../dionisio-net" }
+dionisio-dom = { path = "../dionisio-dom" }
+dionisio-layout = { path = "../dionisio-layout" }
+dionisio-render = { path = "../dionisio-render" }
+dionisio-js = { path = "../dionisio-js" }
+dionisio-rose = { path = "../dionisio-rose" }
+dionisio-devtools = { path = "../dionisio-devtools" }
+serde.workspace = true
+sha2.workspace = true
+hex.workspace = true

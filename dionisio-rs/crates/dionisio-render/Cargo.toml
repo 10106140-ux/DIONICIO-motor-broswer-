@@ -1,0 +1,8 @@
+[package]
+name = "dionisio-render"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+dionisio-layout = { path = "../dionisio-layout" }

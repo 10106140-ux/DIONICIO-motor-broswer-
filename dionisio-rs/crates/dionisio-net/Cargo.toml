@@ -1,0 +1,10 @@
+[package]
+name = "dionisio-net"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+dionisio-core = { path = "../dionisio-core" }
+ureq.workspace = true
+url.workspace = true
